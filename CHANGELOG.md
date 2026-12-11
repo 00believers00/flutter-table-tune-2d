@@ -1,5 +1,6 @@
 ## [0.1.0] - Update 2026-12-11
 - **BREAKING**: Migrated from `package:flutter/material.dart` to `package:material_ui/material_ui.dart`, which is deprecated as of Flutter 3.50 (after v3.47.0-0.0.pre). Adds a dependency on `material_ui: ^1.13.0`.
+- Raises the minimum SDK to Dart `>=3.13.0` (Flutter >=3.47.0), as required by `material_ui`.
 - Apps that still import `package:flutter/material.dart` cannot use this version: the two libraries define distinct classes, so theme, localization and `Material`/`Scaffold` ancestor lookups fail. Migrate the app, or stay on 0.0.14. See https://docs.flutter.dev/release/breaking-changes/material-ui-and-cupertino-ui (section "Using migrated dependencies in an unmigrated app").
 
 ## [0.0.14] - Update 2026-05-23
