@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:tuning_table/data/models/point_model.dart';
 import 'package:tuning_table/shared/extensions/decimal.dart';
 

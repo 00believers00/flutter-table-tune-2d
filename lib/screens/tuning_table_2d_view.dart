@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:tuning_table/shared/widgets/pointer_table/pointer_table.dart';
 
 import '../data/models/enum_types.dart';

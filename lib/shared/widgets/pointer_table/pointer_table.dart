@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../data/models/pointer_settings.dart';
 import '../../../data/services/tuning_table_2d_controller.dart';
