@@ -3,7 +3,7 @@
     "source.fixAll.eslint": "explicit",
     "source.fixAll": "explicit"
   },
-  "dart.flutterSdkPath": ".fvm/versions/3.35.3",
+  "dart.flutterSdkPath": ".fvm/versions/3.50.2",
   "search.exclude": {
     "**/.fvm": true
   },
